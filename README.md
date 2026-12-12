@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Datadog Notebooks](https://datadoghq.com)**  
-
-  Interactive telemetry-driven investigation and postmortem notebook allowing responders to combine live metrics, logs, traces, and Markdown commentary in real time.
-
-
-
-- **[Honeycomb (Query History & Boards)](https://honeycomb.io)**  
-
-  High-cardinality observability workspace featuring shareable BubbleUp investigation boards, query permalinks, and collaborative incident debugging trails.
-
-
-
-- **[Grafana Cloud Explore & Incident](https://grafana.com)**  
-
-  Hosted observability exploration and incident response suite uniting ad-hoc PromQL/LogQL/TraceQL queries, automated timelines, and post-incident reviews.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative SQL and Python investigation notebook used during data and infrastructure incidents to run ad-hoc root-cause queries and share live findings.
-
-
-
-- **[Observable](https://observablehq.com)**  
-
-  Reactive JavaScript and SQL data analysis notebook enabling rapid visual anomaly investigation, latency distribution charting, and shareable incident reports.
-
-
-
-- **[Notion](https://notion.so)**  
-
-  Real-time multiplayer workspace widely used for live incident war-room timelines, structured postmortem templates, and searchable SRE runbook wikis.
-
-
-
-- **[Atlassian Confluence](https://atlassian.com)**  
-
-  Enterprise team documentation platform tightly integrated with Jira Service Management and Opsgenie for automated incident postmortems and runbooks.
-
-
-
-- **[HackMD](https://hackmd.io)**  
-
-  Real-time collaborative Markdown editor favored by engineering and security teams for fast, low-friction live incident note-taking and technical RFCs.
-
-
-
-- **[Slab](https://slab.com)**  
-
-  Modern team knowledge base and runbook hub integrating with Slack, GitHub, and observability tools to surface remediation guides during outages.
-
-
-
-- **[FireHydrant / Rootly / Incident.io (Incident Workspaces)](https://rootly.com)**  
-
-  Dedicated SaaS incident management platforms providing live collaborative timelines, Slack war-room synchronization, and automated postmortem generation.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Datadog Notebooks](https://datadoghq.com)** | Interactive telemetry-driven investigation and postmortem notebook allowing responders to combine live metrics, logs, traces, and Markdown commentary in real time. | Pro: $15/host/month (annual) | Free forever up to 5 hosts and 1-day metric retention; 14-day free trial for Pro/Enterprise features |
+| **[Honeycomb (Query History & Boards)](https://honeycomb.io)** | High-cardinality observability workspace featuring shareable BubbleUp investigation boards, query permalinks, and collaborative incident debugging trails. | Pro: $150/month (up to 50M events/month) | Free forever up to 20M events/month, 100M time-series data points/month, and 2,000 EPS ingest rate |
+| **[Grafana Cloud Explore & Incident](https://grafana.com)** | Hosted observability exploration and incident response suite uniting ad-hoc PromQL/LogQL/TraceQL queries, automated timelines, and post-incident reviews. | Pro: $19/month base + usage | Free forever up to 10K active metric series, 50 GB logs, 50 GB traces, 50 GB profiles/month, 14-day retention, and 3 active users |
+| **[Hex](https://hex.tech)** | Collaborative SQL and Python investigation notebook used during data and infrastructure incidents to run ad-hoc root-cause queries and share live findings. | Professional: $36/editor/month | Free forever (Community) for solo use with small compute, up to 5 published apps, and 7-day version history |
+| **[Observable](https://observablehq.com)** | Reactive JavaScript and SQL data analysis notebook enabling rapid visual anomaly investigation, latency distribution charting, and shareable incident reports. | Pro: $22/editor/month (annual) | Free forever with 50 min/month compute, 1 GB/month file attachments, and watermarked embeds |
+| **[Notion](https://notion.so)** | Real-time multiplayer workspace widely used for live incident war-room timelines, structured postmortem templates, and searchable SRE runbook wikis. | Plus: $10/user/month (annual) | Free forever for solo (unlimited blocks); 2+ members capped at 1,000 blocks, 5 MB/file (512 MB total), 7-day history, and 10 guests |
+| **[Atlassian Confluence](https://atlassian.com)** | Enterprise team documentation platform tightly integrated with Jira Service Management and Opsgenie for automated incident postmortems and runbooks. | Standard: $5.42/user/month | Free forever up to 10 users, 2 GB storage, and basic permissions (exceeding 10 users triggers 7-day Standard trial) |
+| **[HackMD](https://hackmd.io)** | Real-time collaborative Markdown editor favored by engineering and security teams for fast, low-friction live incident note-taking and technical RFCs. | Basic/Prime: $5/user/month | Free forever with unlimited personal notes and up to 3 collaborators per note |
+| **[Slab](https://slab.com)** | Modern team knowledge base and runbook hub integrating with Slack, GitHub, and observability tools to surface remediation guides during outages. | Startup: $6.67/user/month (annual) | Free forever up to 10 users, 10 MB/attachment, 90-day version history, and 10 standard integrations |
+| **[Rootly](https://rootly.com)** | Dedicated SaaS incident management platform providing live collaborative timelines, Slack war-room synchronization, and automated postmortem generation. | Incident Response: $20/user/month | No permanent free tier; 14-day free trial with full platform access (pay-what-you-can from $1 for startups under 25 employees) |
 
 
 
